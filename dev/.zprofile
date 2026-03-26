@@ -20,6 +20,7 @@ if command -v tmux >/dev/null 2>&1; then
       "oscar:~/nature-repos/oscar-magazine-enhanced-content"
       "trump-widget:~/nature-repos/oscar-magazine-enhanced-content/src/interactive/2025/trump-widget"
       "ai-widget:~/nature-repos/oscar-magazine-enhanced-content/src/interactive/2025/ai-widget"
+      "nature-svelte-components:~/nature-repos/oscar-magazine-enhanced-content/src/shared/nature-svelte-components"
     )
 
     # ------------------------------------------------------------------
