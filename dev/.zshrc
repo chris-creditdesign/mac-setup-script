@@ -22,3 +22,8 @@ source ~/Repos/springernature/sn-zsh-extensions/springernature.plugin.zsh
 # Add Sublime Text 'subl' to PATH
 export PATH="/Applications/Sublime Text.app/Contents/SharedSupport/bin:$PATH"
 
+# The next line updates PATH for the Google Cloud SDK.
+if [ -f '/Users/chrisryan/google-cloud-sdk/path.zsh.inc' ]; then . '/Users/chrisryan/google-cloud-sdk/path.zsh.inc'; fi
+
+# The next line enables shell command completion for gcloud.
+if [ -f '/Users/chrisryan/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/chrisryan/google-cloud-sdk/completion.zsh.inc'; fi
