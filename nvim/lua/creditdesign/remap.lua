@@ -25,7 +25,7 @@ vim.keymap.set("x", "<leader>p", [["_dP]])
 -- In normal and visual mode, pressing <leader>y yanks (copies) the selected text to the system clipboard.
 vim.keymap.set({ "n", "v" }, "<leader>y", [["+y]])
 
--- In normal mode, pressing <leader>Y yanks (copies) the current line to the system clipboard.
+-- In normal mode, pressing <leader>Y yanks (copies) from the cursor to the end of current line to the system clipboard.
 vim.keymap.set("n", "<leader>Y", [["+Y]])
 
 -- In normal and visual mode, pressing <leader>d deletes the selected text without copying it to the clipboard.
