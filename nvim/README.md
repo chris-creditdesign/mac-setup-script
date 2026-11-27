@@ -1,5 +1,15 @@
 # Neovim config
 
+- Tested with Neovim 0.12.6.
+- Run mise install to install the pinned Tree-sitter CLI.
+- Start Neovim to bootstrap lazy.nvim and install plugins.
+- Install language parsers using:
+   ```vim
+     :TSInstall svelte javascript typescript tsx html css json c lua
+   ```
+- Use :Lazy update for plugin updates and :Lazy restore to restore plugin versions from the lockfile.
+- Treesitter parsers and Mason tools are not pinned by lazy-lock.json.
+
 ## Lazy.nvim
 
 https://github.com/folke/lazy.nvim
@@ -49,3 +59,11 @@ https://github.com/junegunn/limelight.vim
 ## Comment.nvim
 
 https://github.com/numToStr/Comment.nvim/tree/master
+
+## Nerdtree
+
+https://github.com/preservim/nerdtree
+
+## Harpoon (deprecated)
+
+https://github.com/theprimeagen/harpoon
