@@ -41,8 +41,8 @@ require("lazy").setup({
 		},
 
 		{
-			"theprimeagen/harpoon",
-			branch = "master",
+			"ThePrimeagen/harpoon",
+			branch = "harpoon2",
 			dependencies = {
 				"nvim-lua/plenary.nvim",
 			},

@@ -64,9 +64,9 @@ https://github.com/numToStr/Comment.nvim/tree/master
 
 https://github.com/preservim/nerdtree
 
-## Harpoon (deprecated)
+## Harpoon 2
 
-https://github.com/theprimeagen/harpoon
+https://github.com/ThePrimeagen/harpoon/tree/harpoon2
 
 ## Conform.nvim
 
