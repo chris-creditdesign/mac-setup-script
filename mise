@@ -1,9 +1,0 @@
-[tools]
-fd = "latest"
-herdr = "latest"
-neovim = "latest"
-nono = "latest"
-opencode = { version = "latest", allow_builds = ["@opencode/cli"] }
-pi = "latest"
-ripgrep = "latest"
-tree-sitter = "0.27.2"
