@@ -65,6 +65,7 @@ require("lazy").setup({
 		"junegunn/goyo.vim",
 		"junegunn/limelight.vim",
 		"numToStr/Comment.nvim",
+		"stevearc/conform.nvim"
 	},
 
 	-- Preserve the current startup-loading behaviour.

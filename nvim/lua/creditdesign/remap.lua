@@ -23,13 +23,13 @@ vim.keymap.set("n", "N", "Nzzzv")
 vim.keymap.set("x", "<leader>p", [["_dP]])
 
 -- In normal and visual mode, pressing <leader>y yanks (copies) the selected text to the system clipboard.
-vim.keymap.set({"n", "v"}, "<leader>y", [["+y]])
+vim.keymap.set({ "n", "v" }, "<leader>y", [["+y]])
 
 -- In normal mode, pressing <leader>Y yanks (copies) the current line to the system clipboard.
 vim.keymap.set("n", "<leader>Y", [["+Y]])
 
 -- In normal and visual mode, pressing <leader>d deletes the selected text without copying it to the clipboard.
-vim.keymap.set({"n", "v"}, "<leader>d", [["_d]])
+vim.keymap.set({ "n", "v" }, "<leader>d", [["_d]])
 
 --[[
 In normal mode, pressing Q does nothing (disables the default Q command).
@@ -37,10 +37,15 @@ In Neovim (and Vim), the Q command in normal mode is used to switch to Ex mode. 
 --]]
 vim.keymap.set("n", "Q", "<nop>")
 
--- In normal mode, pressing <leader>f formats the code using the LSP (Language Server Protocol) formatter.
-vim.keymap.set("n", "<leader>f", vim.lsp.buf.format)
+-- Format the current buffer on demand.
+vim.keymap.set("n", "<leader>f", function()
+	require("conform").format({
+		async = false,
+		timeout_ms = 3000,
+	})
+end, {
+	desc = "Format buffer",
+})
 
 -- Keybinding to make <leader> w save the current file
 vim.keymap.set('n', '<leader>w', ':w<CR>', { noremap = true, silent = true })
-
-
