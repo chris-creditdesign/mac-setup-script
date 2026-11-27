@@ -67,3 +67,7 @@ https://github.com/preservim/nerdtree
 ## Harpoon (deprecated)
 
 https://github.com/theprimeagen/harpoon
+
+## Conform.nvim
+
+https://github.com/stevearc/conform.nvim
