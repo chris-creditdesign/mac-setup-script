@@ -1,8 +1,8 @@
 # Neovim config
 
-## Packer
+## Lazy.nvim
 
-https://github.com/wbthomason/packer.nvim
+https://github.com/folke/lazy.nvim
 
 ## Telescope 
 

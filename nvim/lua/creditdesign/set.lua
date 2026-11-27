@@ -29,8 +29,6 @@ vim.opt.termguicolors = true
 -- Keeps 8 lines visible above and below the cursor when scrolling, making it easier to maintain context.
 vim.opt.scrolloff = 8
 
-vim.cmd.colorscheme("monokai-pro")
-
 -- Always show the sign column to prevent text shifting
 vim.opt.signcolumn = "yes"
 
