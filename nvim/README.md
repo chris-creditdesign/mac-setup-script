@@ -56,10 +56,6 @@ https://github.com/junegunn/goyo.vim
 
 https://github.com/junegunn/limelight.vim
 
-## Comment.nvim
-
-https://github.com/numToStr/Comment.nvim/tree/master
-
 ## Nerdtree
 
 https://github.com/preservim/nerdtree

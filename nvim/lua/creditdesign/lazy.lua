@@ -64,7 +64,6 @@ require("lazy").setup({
 		"github/copilot.vim",
 		"junegunn/goyo.vim",
 		"junegunn/limelight.vim",
-		"numToStr/Comment.nvim",
 		"stevearc/conform.nvim"
 	},
 
